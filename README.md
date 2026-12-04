@@ -1,69 +1,112 @@
-<div align="center">
+\<div align="center" width="50">
 
-# 👋 Hi, I'm Mazen Mansour
+# Mazen Mansour
 
-### 💻 Programmer | Computer Science Student | Tech Enthusiast
+### 💻 Programmer | CS Enthusiast | Future Developer
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="60%"/>
+\<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true](https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true)" alt="Hello Coders" width="60%"/> \<br>
+\<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true](https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true)" alt="Workspace" width="40%"/>\<br>
 
-<br>
+\<details> \<summary>\<strong>🎧 Busy Coding & Vibing To:\</strong>\</summary>
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="40%"/>
+**Music • Coding • Movies**
 
-<br>
+\</details>
 
-**Welcome to my GitHub Profile!**
 
-*Learning, Building, and Improving Every Day.*
 
-</div>
+\</div>
 
----
+\<hr>
 
-## 👨‍💻 About Me
+## 🚀 Languages & Tools I Use
 
-- 🎓 Student at **Faculty of Computers and Information – MUST University**.
-- 💻 Interested in Programming and Software Development.
-- 🌱 Currently learning **C++ and Web Development**.
-- 🔐 Interested in **Cybersecurity**.
-- 🚀 Always looking to learn new technologies and improve my skills.
-- 🎯 My goal is to become a professional software developer.
 
----
 
-## 🛠️ Languages & Tools
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+\
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📚 Currently Learning
 
 ```cpp
-#include <iostream>
-using namespace std;
+// About Me
 
-int main() {
-
+class MazenMansour {
+public:
     string name = "Mazen Mansour";
-
+    string field = "Computer Science";
+    
     string interests[] = {
         "Programming",
+        "Software Development",
         "Cybersecurity",
         "Web Development"
     };
 
-    cout << "Never stop learning!" << endl;
+    string hobbies[] = {
+        "Football",
+        "Movies",
+        "Music"
+    };
+};
+```
 
-    return 0;
-}
+## 👨‍💻 About Me
+
+- 💻 Passionate about Programming and Technology.
+- 🌱 Currently improving my **C++** skills.
+- 🌐 Exploring **HTML, CSS & Web Development**.
+- 🔐 Interested in **Cybersecurity**.
+- 🚀 Always learning and exploring new technologies.
+- 🎯 Focused on becoming a better programmer every day.
+
+\<img align="right" src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png)" width="15%" alt="Penguin"/>
+
+## ⚽ Beyond Coding
+
+- 🔵🔴 Huge **FC Barcelona** fan.
+- ⭐ Favorite Players: **Messi, Pedri & Iniesta**.
+- 🎬 Love watching foreign movies.
+- 🎵 Music enthusiast.
+- ⚽ Football is more than just a game!
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="48%">
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" width="40%">
+
+\</a>
+
+\</div>
+
+---
+
+## 💻 Code Cycle
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png)" width="10%" alt="Bug"/>
+\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;
+\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png)" width="10%" alt="Working"/>
+\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;
+\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png)" width="10%" alt="Unexpected Success"/>
+
+### Eat. Sleep. Code. Repeat.
+
+---
+
+**"Every expert was once a beginner."**
+
+
+
+\</div>
