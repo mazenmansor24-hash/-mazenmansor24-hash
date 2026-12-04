@@ -1,15 +1,16 @@
 \<div align="center" width="50">
 
-# Mazen Mansour
+\<h1>Mazen Mansour\</h1>
 
-### 💻 Programmer | CS Enthusiast | Future Developer
+### 💻 Programmer | Computer Science | Tech Enthusiast
 
 \<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true](https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true)" alt="Hello Coders" width="60%"/> \<br>
 \<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true](https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true)" alt="Workspace" width="40%"/>\<br>
 
-\<details> \<summary>\<strong>🎧 Busy Coding & Vibing To:\</strong>\</summary>
+\<details>
+\<p>\<strong>\<summary>Busy Coding & Vibing to:\</summary>\</strong>\</p>
 
-**Music • Coding • Movies**
+🎧 Music • Coding • Movies
 
 \</details>
 
@@ -19,8 +20,7 @@
 
 \<hr>
 
-## 🚀 Languages & Tools I Use
-
+\
 
 
 
@@ -32,81 +32,65 @@
 
 
 ```cpp
-// About Me
+// tools_I_use organized
 
-class MazenMansour {
+class About {
 public:
-    string name = "Mazen Mansour";
-    string field = "Computer Science";
-    
-    string interests[] = {
+    const string name = "Mazen Mansour";
+
+    const string field = "Computer Science";
+
+    const string programmingLanguages[] = {
+        "C++", "C"
+    };
+
+    const string webTechnologies[] = {
+        "HTML", "CSS"
+    };
+
+    const string editors[] = {
+        "Visual Studio Code"
+    };
+
+    const string interests[] = {
         "Programming",
         "Software Development",
         "Cybersecurity",
         "Web Development"
     };
-
-    string hobbies[] = {
-        "Football",
-        "Movies",
-        "Music"
-    };
 };
 ```
 
-## 👨‍💻 About Me
-
-- 💻 Passionate about Programming and Technology.
-- 🌱 Currently improving my **C++** skills.
-- 🌐 Exploring **HTML, CSS & Web Development**.
-- 🔐 Interested in **Cybersecurity**.
-- 🚀 Always learning and exploring new technologies.
-- 🎯 Focused on becoming a better programmer every day.
-
-\<img align="right" src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png)" width="15%" alt="Penguin"/>
-
-## ⚽ Beyond Coding
-
-- 🔵🔴 Huge **FC Barcelona** fan.
-- ⭐ Favorite Players: **Messi, Pedri & Iniesta**.
-- 🎬 Love watching foreign movies.
-- 🎵 Music enthusiast.
-- ⚽ Football is more than just a game!
-
----
-
-## 📊 GitHub Statistics
+- \<img alt="GIF" src="[https://github.com/SP-XD/SP-XD/blob/main/images/Developer.gif](https://github.com/SP-XD/SP-XD/blob/main/images/Developer.gif)" width="25" />   I'm currently improving my **C++ skills**.
+- \<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/hyperkitty.gif?raw=true](https://github.com/SP-XD/SP-XD/blob/main/images/hyperkitty.gif?raw=true)" width="20" />    Exploring **Web Development & Cybersecurity**. \<br>
+- \<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/message.gif](https://github.com/SP-XD/SP-XD/blob/main/images/message.gif)" width="25" />   Ask me about **Programming, Football, or Movies**. \<br>
+- \<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/letterbox.gif](https://github.com/SP-XD/SP-XD/blob/main/images/letterbox.gif)" width="25" />   Huge fan of **FC Barcelona** 🔵🔴\<br>
+-   \<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true](https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true)" width="12" />    Favorite Players: **Messi, Pedri & Iniesta**.\<br>
 
 \<div align="center">
 
 \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="48%">
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" width="40%">
+\<img src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=nord_dark](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME\&theme=nord_dark)" width="32.5%"> \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=nord_dark](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME\&theme=nord_dark)" width="32.5%"> \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=nord_dark](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME\&theme=nord_dark)" width="32.5%">
 
 \</a>
 
-\</div>
+\<details> \<summary>More stats\</summary>
 
----
+\<img align="center" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=nord_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME\&theme=nord_dark)">
 
-## 💻 Code Cycle
+\</details>
 
-\<div align="center">
+\<hr>
 
-\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png)" width="10%" alt="Bug"/>
+**Code Cycle**\<br>
+
+\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png)" width="10%" alt="Broken system!"/>
 \&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;
-\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png)" width="10%" alt="Working"/>
+\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png)" width="10%" alt="It's working!"/>
 \&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;
-\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png)" width="10%" alt="Unexpected Success"/>
+\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png)" width="10%" alt="It's working but you don't know how!"/>\<br>
 
-### Eat. Sleep. Code. Repeat.
-
----
-
-**"Every expert was once a beginner."**
-
-
+**"Keep Learning, Keep Building, Never Stop!"**
 
 \</div>
